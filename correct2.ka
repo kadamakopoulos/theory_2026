@@ -1,26 +1,26 @@
 --File: correct2.ka
 --Akolouthia Fibonacci me while loop
-
-const MAXN = 15: int;
-
-fun fibonacci(n: int) -> int:
+ 
+const MAXN = 15: int;                       --stathera gia to plithos twn arithmwn fibonacci
+ 
+fun fibonacci(n: int) -> int:               --synartisi pou ypologizei ton n-osto arithmo fibonacci
     a, b, tmp, i: int;
-    a = 0;
+    a = 0;                                  --arxikes times
     b = 1;
     i = 2;
-    while (i <= n):
+    while (i <= n):                         --kathe fora o neos oros einai to athroisma twn dyo proigoumenwn
         tmp = a + b;
         a = b;
         b = tmp;
         i = i + 1;
     od;
-    return b;
+    return b;                               --epistrofi apotelesmatos
 nuf;
-
-fun main():
+ 
+fun main():                                 --kyrio programma
     i: int;
     writeText("Akolouthia Fibonacci:\n");
-    for i in [1: MAXN]:
+    for i in [1: MAXN]:                     --typwnei ola ta fibonacci apo 1 mexri MAXN
         writeText("fib(");
         writeInt(i);
         writeText(") = ");
@@ -28,3 +28,4 @@ fun main():
         writeText("\n");
     rof;
 nuf;
+ 
