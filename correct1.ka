@@ -1,24 +1,25 @@
 --File:correct1.ka
 --Paradeigma me for loop, sunartiseis kai @def
-
+ 
+--to N antikathistatai me 8 prin tin syntaktiki analysi
 @def N 8
-
-a, b, result: int;
-
-fun square(n: int) -> int:
+ 
+a, b, result: int;                          --katholikes metavlites
+ 
+fun square(n: int) -> int:                  --synartisi pou epistrefei to tetragwno tou n
     i: int;
     i = n * n;
     return i;
 nuf;
-
-fun printLine():
+ 
+fun printLine():                            --synartisi xwris orismata pou typwnei mia grammi
     writeText("----------\n");
 nuf;
-
-fun main():
+ 
+fun main():                                 --kyrio programma
     i: int;
-    writeText("Tetragwna:\n");
-    for i in [1: N]:
+    writeText("Tetragwna:\n");              --typwnei titlo
+    for i in [1: N]:                        --vroxos apo 1 mexri kai N
         writeInt(i);
         writeText(" * ");
         writeInt(i);
@@ -26,12 +27,13 @@ fun main():
         writeInt(square(i));
         writeText("\n");
     rof;
-    printLine();
-    writeText("Dose 2 arithmous: ");
+    printLine();                            --klisi synartisis xwris orismata
+    writeText("Dose 2 arithmous: ");        --diavazei 2 arithmous kai ypologizei to athroisma
     a = readInt();
     b = readInt();
     result = a + b;
-    writeText("Athroisma: ");
+    writeText("Athroisma: ");               --typwnei to apotelesma
     writeInt(result);
     writeText("\n");
 nuf;
+ 
